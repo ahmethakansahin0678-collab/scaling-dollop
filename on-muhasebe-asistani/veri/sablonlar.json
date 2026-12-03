@@ -1,0 +1,55 @@
+{
+  "_aciklama": "Genel şablonlar. Mükellefe özgü bilgi (kod, yükümlülük seçimi, e-posta) burada DEĞİL, panelin ayarlar/genel belgesinde durur.",
+  "beyanname": {
+    "berat": {"baslik": "e-Defter beratı", "takvim": "e-Defter Beratı", "sira": 10, "onek": "e-Defter", "anahtar": "e-defter"},
+    "muhtasar": {"baslik": "Muhtasar ve prim hizmet", "takvim": "Muhtasar (MPHB)", "sira": 20, "onek": "Muhtasar", "anahtar": "muhtasar"},
+    "kdv": {"baslik": "KDV", "takvim": "KDV", "sira": 30, "onek": "KDV", "anahtar": "kdv"},
+    "sgk": {"baslik": "SGK prim ödemesi", "takvim": "SGK prim", "sira": 40, "onek": "SGK", "anahtar": "sgk"},
+    "babs": {"baslik": "Ba-Bs (kağıt belgeler)", "takvim": "Ba-Bs", "sira": 50, "onek": "Ba-Bs", "anahtar": "ba-bs"},
+    "gecici": {"baslik": "Geçici vergi", "takvim": "Geçici Vergi", "sira": 60, "onek": "Geçici vergi", "anahtar": "geçici"},
+    "kurumlar": {"baslik": "Kurumlar vergisi", "takvim": "Kurumlar Vergisi", "sira": 70, "onek": "Yıllık kurumlar", "anahtar": "kurumlar"},
+    "gelir": {"baslik": "Gelir vergisi", "takvim": "Gelir Vergisi", "sira": 75, "onek": "Yıllık gelir", "anahtar": "gelir vergisi"}
+  },
+  "evrak": {
+    "alis": "Alış faturaları (kağıt ve e-arşiv dahil)",
+    "satis": "Satış faturaları ve iptaller",
+    "banka": "Banka ekstreleri (tüm hesaplar)",
+    "kasa": "Kasa ve masraf fişleri",
+    "kart": "Kredi kartı ekstreleri",
+    "puantaj": "Puantaj, personel giriş-çıkış, avanslar",
+    "pos": "POS / ÖKC Z raporları",
+    "ithalat": "İthalat dosyası belgeleri (gümrük, navlun, sigorta)",
+    "cek_senet": "Alınan / verilen çek-senet bordroları"
+  },
+  "rutin": {
+    "kapanis": {"baslik": "Önceki ay kapanışı: kayıtlar tam, mizan alındı", "gun": 10},
+    "ters_bakiye": {"baslik": "Ters bakiye taraması (mizan-analiz)", "gun": 10},
+    "kdv_mutabakat": {"baslik": "191/391 mutabakatı", "kdv_ic_hedef": true},
+    "tevkifat": {"baslik": "Tevkifatlı satış listesi", "kdv_ic_hedef": true}
+  },
+  "yil_sonu": {
+    "stok": {"baslik": "Yıl sonu stok sayımı ve tutanağı", "ay": 12, "gun": 31},
+    "kasa_sayim": {"baslik": "Yıl sonu kasa sayım tutanağı", "ay": 12, "gun": 31},
+    "degerleme": {"baslik": "Yıl sonu değerleme: 31.12 kurlarıyla dövizli banka ve cariler (VUK 280)", "ay": 1, "gun": 10}
+  },
+  "gunluk": {
+    "akis": [
+      ["a1", "Gelenleri topla (e-posta, entegratör, kargo)"],
+      ["a2", "Alış faturaları (doğru firma, hesap, KDV oranı)"],
+      ["a3", "Satış faturaları (numara sırası, iptaller, tevkifat)"],
+      ["a4", "Banka hareketleri (belirsizler askıya)"],
+      ["a5", "ÖKC ve personel fişleri"],
+      ["a6", "Geçmiş dönem cari düzeltmesi (1–2 cari)"]
+    ],
+    "kontrol": [
+      ["k1", "Gelen e-fatura sayısı = girilen"],
+      ["k2", "Kesilen fatura sayısı = girilen"],
+      ["k3", "102 bakiyesi = banka ekstresi"],
+      ["k4", "Askı listesi soruldu"],
+      ["k5", "Kasa eksi bakiye vermiyor"],
+      ["k6", "İşlenemeyen fişler listede"],
+      ["k7", "Cari düzeltmeler tabloda"],
+      ["k8", "Yarının soruları yazılı"]
+    ]
+  }
+}

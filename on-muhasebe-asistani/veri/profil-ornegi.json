@@ -1,0 +1,29 @@
+{
+  "_aciklama": "ÖRNEK profil (uydurma kodlar). Gerçek mükellef profili bu depoya yazılmaz: panelin ayarlar/genel belgesinde tutulur. Depo herkese açıktır.",
+  "imza": "Ad Soyad\nSerbest Mali Müşavir",
+  "mukellefler": {
+    "ORN1": {
+      "sermaye_sirketi": true,
+      "yukumlulukler": ["berat", "muhtasar", "kdv", "sgk", "babs", "gecici", "kurumlar"],
+      "evrak_gunu": 5,
+      "evrak": ["alis", "satis", "banka", "kasa", "kart", "puantaj"],
+      "rutin": ["kapanis", "ters_bakiye", "kdv_mutabakat", "tevkifat"],
+      "yil_sonu": ["stok", "kasa_sayim", "degerleme"],
+      "eposta": "",
+      "teyit": ""
+    },
+    "ORN2": {
+      "sermaye_sirketi": false,
+      "yukumlulukler": ["muhtasar", "kdv", "babs", "gelir"],
+      "evrak_gunu": 3,
+      "evrak": ["alis", "satis", "banka"],
+      "rutin": ["kapanis"],
+      "yil_sonu": [],
+      "eposta": "",
+      "teyit": "Şahıs işletmesi: geçici vergi ve berat seçimi teyit edilecek."
+    }
+  },
+  "ozel_isler": [
+    {"mukellef": "ORN1", "kalem": "ozel-ornek", "baslik": "Örnek tek seferlik iş", "son_gun": "2027-04-30", "ic_hedef_gun": 7, "tur": "rutin"}
+  ]
+}

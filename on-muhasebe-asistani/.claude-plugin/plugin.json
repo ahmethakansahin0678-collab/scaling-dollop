@@ -1,0 +1,6 @@
+{
+  "name": "on-muhasebe-asistani",
+  "version": "0.1.0",
+  "description": "Mali müşavirlik ofisi için ön muhasebe asistanı: beyanname ve ödeme takvimi, mükelleften evrak takibi, günlük kontrol ve tahsilat; web takip paneli, sabah brifingi, Google Takvim hatırlatmaları ve haftalık e-posta özeti. Tarihleri muhasebe-agent takvim motorundan alır.",
+  "author": { "name": "Ahmet Hakan Şahin" }
+}
