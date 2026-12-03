@@ -89,3 +89,4 @@ cd motor && python3 -m unittest discover -s tests
 - KDV2 (sorumlu sıfatıyla KDV) beyannamesi şablonda yoktur; gerekiyorsa panelden iş olarak ekleyin.
 - GİB veya SGK süre uzatması otomatik uygulanmaz: asistan duyuruyu bulur, linkiyle bildirir, son günü sizin onayınızla değiştirir.
 - Zamanlanmış sabah görevi bu eklentiye değil panele dayanır. Eklenti o oturumda yüklü değilse görev yeni ayın planını kendisi üretemez; brifingde "`/ay-plani` çalıştırın" diye hatırlatır.
+- Görevin pazartesi e-postası, evrak taslakları ve yeni ayın takvim etkinlikleri için Gmail ve Google Takvim bağlayıcıları görevde seçili olmalıdır. Değilse brifing yine panele yazılır; yapılamayan adım brifingin sonunda `SORUN` başlığıyla bildirilir.

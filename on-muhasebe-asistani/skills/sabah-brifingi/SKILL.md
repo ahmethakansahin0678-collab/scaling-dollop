@@ -32,8 +32,9 @@ Aynı mükellefin aynı gün beklenen evrakı tek satırda toplanır. Tahsilatta
    - Önümüzdeki 7 günde son günü olan beyanname varsa GİB/SGK süre uzatma araması; resmî duyuru varsa `UZATMA` başlığıyla link. Yoksa bir şey yazma.
    - `teyit` bekleyen profil veya `teyit: true` iş: `TEYİT` başlığıyla tek satır.
    - Ayın 20'sinden sonra: gelecek ayın `plan/<ay>` belgesi yoksa "`<Ay>` planı panelde yok — `/ay-plani <ay>` çalıştırın"; varsa ve `takvim` `false` ise `ay-plani` becerisinin 5. adımıyla etkinlikleri yaz.
-5. **Panele kaydet:** `brifing/<bugün>` → `set {tarih, saat: "08:17", metin, sayilar}`. Belge zaten varsa (aynı gün ikinci çalıştırma) önce oku, `ifVersion` ile `update` et.
-6. **Pazartesi haftalık özet:** Kullanıcının **kendi** Gmail adresine gönder (yalnız ona; mükellefe asla). Konu: `Haftalık iş özeti — 7 Aralık 2026`. Gövde: brifing metni + "Geçen hafta tamamlanan: N iş" (`isler where durum == "yapildi"` ve `yapildi_tarih` ≥ bugün − 7) + panel linki. Adres bilinmiyorsa göndermek yerine taslak bırak ve söyle.
+   - Bugün gereken bir adım yapılamıyorsa (Gmail veya Google Takvim aracı oturumda yok, yazma reddedildi): `SORUN` başlığıyla kısa satır, ör. "Gmail bağlayıcısı bu oturumda yok — haftalık özet gönderilmedi." Diğer adımlara devam et.
+5. **Panele kaydet:** `brifing/<bugün>` → `set {tarih, saat: <şimdiki saat, Europe/Istanbul>, metin, sayilar}`. Belge zaten varsa (aynı gün ikinci çalıştırma) önce oku, `ifVersion` ile `update` et.
+6. **Pazartesi haftalık özet:** Kullanıcının **kendi** Gmail adresine gönder (yalnız ona; mükellefe asla). Konu: `Haftalık iş özeti — 7 Aralık 2026`. Gövde: brifing metni + "Geçen hafta tamamlanan: N iş" (`isler where durum == "yapildi"` ve `yapildi_tarih` ≥ bugün − 7) + panel linki. Adres bilinmiyorsa göndermek yerine taslak bırak ve söyle. Gmail aracı yoksa gönderme; 4. adımdaki `SORUN` satırı yeterli.
 7. **Cevap:** Önce ilk satır, sonra bölümler. Telefonda okunacak; kısa tut, tablo kullanma.
 
 ## Örnek çıktı (uydurma kodlar)
